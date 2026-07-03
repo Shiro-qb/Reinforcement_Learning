@@ -65,7 +65,7 @@ print("Training finished! Your Q-Table is ready.")
 
 print("\n🤖 Watch the AI play using its Q-Table!")
 # 1. Create a visual environment to watch the master at work
-visual_env = gym.make("FrozenLake-v1", render_mode="human", is_slippery=False)
+visual_env = gym.make("FrozenLake-v1", render_mode="human", is_slippery=True)
 state, info = visual_env.reset()
 terminated = False
 truncated = False
